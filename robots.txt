@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://denisyoruv-spec.github.io/small-home-upgrades/sitemap.xml
